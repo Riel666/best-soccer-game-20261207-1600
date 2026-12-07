@@ -1,0 +1,29 @@
+/* Stadium of Small Giants — page chrome around the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a1f16;
+  color: #dcefe4;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+}
+canvas {
+  display: block;
+  width: 1280px;
+  max-width: 100%;
+  height: auto;
+  background: #2e7d32;
+}
+#hint {
+  margin: 0;
+  padding: 10px 14px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #b3d2bd;
+  text-align: center;
+}
+#hint b { color: #f2f7f2; }
